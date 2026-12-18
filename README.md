@@ -1,5 +1,7 @@
 # BOOSTLINE
 
+[![CI](https://github.com/phanindra798/Flying-Car-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/phanindra798/Flying-Car-Game/actions/workflows/ci.yml)
+
 A mobile-first browser arcade highway stunt runner, with desktop keyboard support. Pick a lane, jump over traffic, spend thruster energy, complete a flip or barrel roll, and land to bank your points.
 
 **Current release: v0.10.0 — Run breakdown.** Six persistent badges give long-term goals for routes, distance, stunts, rings, Gold finishes and high scores. The garage shows progress and results announce new unlocks.
